@@ -30,7 +30,7 @@ export default function Hero({ portrait }: { portrait?: string }) {
   return (
     <section
       id="top"
-      className="grid-bg relative flex min-h-[100svh] flex-col justify-center pb-20 pt-28 md:pt-32"
+      className="relative flex min-h-[100svh] flex-col justify-center pb-20 pt-28 md:pt-32"
     >
       <motion.div
         variants={container}

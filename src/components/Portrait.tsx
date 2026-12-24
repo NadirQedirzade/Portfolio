@@ -4,7 +4,7 @@
  *
  * With a photo (`/public/images/profile.*`) it shows the photo in monochrome,
  * returning to color on hover. Without one it shows the NQ mark on a quiet
- * ruled field, only on large screens, so a missing photo never leaves an
+ * flat field, only on large screens, so a missing photo never leaves an
  * empty block on a phone.
  */
 function CropMarks() {
@@ -44,11 +44,6 @@ export default function Portrait({
           <div
             aria-hidden
             className="absolute inset-0 flex items-center justify-center"
-            style={{
-              backgroundImage:
-                "linear-gradient(to right, var(--grid) 1px, transparent 1px), linear-gradient(to bottom, var(--grid) 1px, transparent 1px)",
-              backgroundSize: "32px 32px",
-            }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img

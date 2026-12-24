@@ -1138,6 +1138,12 @@ export const achievements = [
     subtitle: "Presenting MedScan AI on stage",
     image: "/images/award-pitch.jpg",
   },
+  {
+    id: "gamedev-3rd",
+    title: "3rd Place — AzTU GameDev Bootcamp",
+    subtitle: "Zenith — 48-hour game jam, November 20–22, 2026",
+    image: "/images/award-gamedev-3rd.jpg",
+  },
 ];
 
 // The 14 certificates Nadir provided, in a fixed display order.
@@ -1221,6 +1227,16 @@ export const certificates = [
     id: "cert-16",
     title: "NeuroBridge AI Hackathon Baku 2026 — Participation",
     src: "/certificates/cert-16.jpg",
+  },
+  {
+    id: "cert-17",
+    title: "AzTU — GameDev Bootcamp (Participation)",
+    src: "/certificates/cert-17.jpg",
+  },
+  {
+    id: "cert-18",
+    title: "Xsolla — AzTU GameDev Bootcamp (Participation)",
+    src: "/certificates/cert-18.jpg",
   },
 ];
 

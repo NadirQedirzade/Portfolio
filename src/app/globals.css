@@ -7,8 +7,8 @@
 
    Dark  · graphite. Never pure black; surfaces step up in small increments and
            are separated by 1px borders rather than shadows.
-   Light · off-white "engineering notebook": a warm-neutral page with a very
-           faint technical grid, and pure-white surfaces that sit on top of it.
+   Light · off-white: a warm-neutral page with pure-white surfaces that sit on
+           top of it. Both page backgrounds are a single flat color.
 
    <html data-theme="light|dark"> is set before first paint (layout.tsx). With
    no attribute (JS off) the OS preference decides. Colors are RGB channels so
@@ -33,8 +33,6 @@
   --fill: rgba(255, 255, 255, 0.045);
   --fill-hover: rgba(255, 255, 255, 0.085);
   --scrollbar: #3a3a3c;
-  --grid: rgba(255, 255, 255, 0.035);
-  --page-grid: none;
 }
 :root[data-theme="light"] {
   color-scheme: light;
@@ -54,9 +52,6 @@
   --fill: rgba(17, 24, 39, 0.045);
   --fill-hover: rgba(17, 24, 39, 0.08);
   --scrollbar: #c7c9ce;
-  --grid: rgba(17, 24, 39, 0.055);
-  --page-grid: linear-gradient(to right, rgba(17, 24, 39, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(17, 24, 39, 0.04) 1px, transparent 1px);
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
@@ -77,9 +72,6 @@
     --fill: rgba(17, 24, 39, 0.045);
     --fill-hover: rgba(17, 24, 39, 0.08);
     --scrollbar: #c7c9ce;
-    --grid: rgba(17, 24, 39, 0.055);
-    --page-grid: linear-gradient(to right, rgba(17, 24, 39, 0.04) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(17, 24, 39, 0.04) 1px, transparent 1px);
   }
 }
 
@@ -113,10 +105,6 @@ html {
 
 body {
   background-color: rgb(var(--ink));
-  /* Light mode only: a faint 80px technical grid. Panels are opaque, so the
-     grid shows through the page and stops at every surface, like ruled paper. */
-  background-image: var(--page-grid);
-  background-size: 80px 80px;
   color: rgb(var(--paper));
   font-size: 1.0625rem;
   line-height: 1.55;
@@ -353,29 +341,7 @@ img {
   .tone {
     transition: filter 450ms ease, transform 700ms var(--ease-out);
   }
-
-  /* Hero technical grid (dark mode; light mode uses the page grid). */
-  .grid-bg::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background-image: linear-gradient(to right, var(--grid) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--grid) 1px, transparent 1px);
-    background-size: 80px 80px;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 88%);
-    mask-image: linear-gradient(to bottom, #000 0%, transparent 88%);
-  }
 }
-:root[data-theme="light"] .grid-bg::before {
-  display: none;
-}
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme]) .grid-bg::before {
-    display: none;
-  }
-}
-
 /* Grayscale applies only on a desktop-sized viewport with a real pointer.
    Narrow windows and every touch device (phones, tablets) keep full color. */
 @media (min-width: 768px) and (hover: hover) and (pointer: fine) {

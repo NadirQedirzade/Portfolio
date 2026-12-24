@@ -65,11 +65,11 @@ export default function Achievements() {
           index="03"
           eyebrow="Achievements"
           title="Recognition along the way."
-          description="Two moments from the road, plus the full certificate archive — click any tile to open it."
+          description="Three moments from the road, plus the full certificate archive — click any tile to open it."
         />
 
         {/* Feature photos */}
-        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2">
+        <div className="grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
           {achievements.map((a, i) => (
             <Reveal key={a.id} delay={i * 0.06}>
               <figure className="group">
