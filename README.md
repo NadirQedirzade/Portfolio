@@ -16,7 +16,7 @@ portfolio/
 │   │   ├── Hero.tsx          # Name, headline, badges, contact CTAs
 │   │   ├── About.tsx         # Bio + skills "build log"
 │   │   ├── Projects.tsx      # SmartCityPulse / MedScan AI / AbituriyentX cards
-│   │   ├── Achievements.tsx  # Feature photos + 16-certificate lightbox grid
+│   │   ├── Achievements.tsx  # Feature photos + 19-certificate lightbox grid
 │   │   ├── Resume.tsx        # CV call-to-action
 │   │   ├── Footer.tsx
 │   │   └── SectionHeading.tsx
