@@ -1238,6 +1238,11 @@ export const certificates = [
     title: "Xsolla — AzTU GameDev Bootcamp (Participation)",
     src: "/certificates/cert-18.jpg",
   },
+  {
+    id: "cert-19",
+    title: "bir — Spark Student-Technology Days (AI Session)",
+    src: "/certificates/cert-19.jpg",
+  },
 ];
 
 export const navLinks = [
